@@ -1,0 +1,19 @@
+# Latin Dance Passion - Zurich's Premium Dance School
+
+Premium Latin dance school located in Zurich (The Jungle Club). Specializing in Salsa Puertorriqueña (LA Style), Salsa Cubana, and Bachata.
+
+## Key Offerings
+- **Free Trial Lessons**: Available for Salsa and Bachata. No partner needed.
+- **Flexible Subscriptions**: Change days, pause during vacations, attend multiple classes.
+- **Atmosphere**: Unique 'Jungle Club' infrastructure with top-tier professional instructors.
+
+## Site Structure
+- [/index.html](https://www.latindancepassion.ch/): Main landing page and value proposition.
+- [/salsa.html](https://www.latindancepassion.ch/salsa/salsa-probelektion/): Registration for free Salsa trial lessons.
+- [/bachata.html](https://www.latindancepassion.ch/bachata/bachata-probelektion/): Registration for free Bachata trial lessons.
+- [/contact.html](https://www.latindancepassion.ch/kontakt/): Contact details, WhatsApp, and location map.
+
+## Technical Details
+- **Location**: Zurich, Switzerland.
+- **Styles**: Salsa (LA/Cuban), Bachata (Sensual/Moderna).
+- **Target**: Beginners to Advanced dancers.
