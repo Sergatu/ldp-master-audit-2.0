@@ -14,25 +14,21 @@
             theme: {
                 extend: {
                     colors: {
-                        "primary": "#f2330d", // Coral highlight
-                        "accent-teal": "#00f5d4", // Neon Teal accent
-                        "background-light": "#f8f6f5",
-                        "background-dark": "#0a0706",
-                        "card-dark": "#181211",
+                        "primary": "#0df2f2",
+                        "coral": "#ff6b6b",
+                        "jungle-dark": "#0a1212",
+                        "jungle-green": "#062a26",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0a1212",
                     },
                     fontFamily: {
                         "display": ["Inter", "sans-serif"]
                     },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
                 },
             },
         }
-    </script>
+</script>
 <style>
         .neon-border-teal {
             box-shadow: 0 0 10px rgba(0, 245, 212, 0.2);
@@ -47,7 +43,7 @@
     </style>
 
     <!-- SEO & Technical Audit 2.0 -->
-    <meta name="description" content="Latin Dance Passion - Zurich's Premium Dance School. Salsa Puertorriqueña, Salsa Cubana and Bachata at The Jungle Club. Join our free trial lessons!">
+    <meta name="description" content="Latin Dance Passion - Zurich's Premium Dance School. Salsa Puertorriqueña, Salsa Cubana and Bachata at The Jungle Club. Nimm an unseren kostenlosen Probelektionen teil!">
     <meta name="keywords" content="Salsa Zurich, Bachata Zurich, Dance School Zurich, Jungle Club, Latin Dance Passion, Salsa Probelektion, Bachata Probelektion">
     <meta property="og:title" content="Latin Dance Passion | Premium Dance School in Zurich">
     <meta property="og:description" content="Experience the passion of Latin dance in the heart of Zurich. Free trial lessons for Salsa and Bachata.">
@@ -85,24 +81,29 @@
 <body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white transition-colors duration-300">
 <div class="relative flex min-h-screen flex-col overflow-x-hidden">
 <!-- Navigation -->
-<header class="fixed top-0 z-50 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4">
-<div class="mx-auto flex max-w-7xl items-center justify-between">
-<div class="flex items-center gap-3">
-<div class="text-primary">
-<span class="material-symbols-outlined text-4xl">local_fire_department</span>
-</div>
-<span class="text-xl font-black uppercase tracking-tighter text-white">Latin Dance <span class="text-accent-teal">Passion</span></span>
-</div>
-<nav class="hidden md:flex items-center gap-10">
-<a class="text-sm font-medium hover:text-accent-teal transition-colors" href="#experience">The Experience</a>
-<a class="text-sm font-medium hover:text-accent-teal transition-colors" href="#registration">Registration</a>
-<a class="text-sm font-medium hover:text-accent-teal transition-colors" href="#location">Location</a>
-</nav>
-<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all coral-glow">
-                    Jetzt Platz sichern
-                </button>
-</div>
+
+<header class="fixed top-0 z-50 w-full border-b border-white/10 bg-jungle-dark/80 backdrop-blur-md">
+    <div class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-3">
+            <div class="text-primary flex items-center">
+                <span class="material-symbols-outlined text-3xl">fluid</span>
+            </div>
+            <h1 class="text-lg font-black tracking-tight text-white uppercase italic">Latin Dance <span class="text-primary">Passion</span></h1>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+            <a class="text-sm font-medium text-white/70 hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium text-white/70 hover:text-primary transition-colors" href="salsa.html">Salsa</a>
+            <a class="text-sm font-medium text-white/70 hover:text-primary transition-colors" href="bachata.html">Bachata</a>
+            <a class="text-sm font-medium text-white/70 hover:text-primary transition-colors" href="contact.html">Kontakt</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <a href="contact.html" class="bg-primary text-jungle-dark px-5 py-2 rounded-lg font-bold text-sm hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+                Join the Club
+            </a>
+        </div>
+    </div>
 </header>
+
 <!-- Hero Section -->
 <section class="relative flex min-h-screen items-center justify-center pt-20">
 <div class="absolute inset-0 z-0 overflow-hidden">
@@ -138,11 +139,11 @@
 </div>
 </div>
 </section>
-<!-- The Experience - Bento Grid -->
+<!-- Das Erlebnis - Bento Grid -->
 <section class="py-24 bg-background-light dark:bg-background-dark px-6 md:px-20" id="experience">
 <div class="mx-auto max-w-7xl">
 <div class="text-center mb-16">
-<h2 class="text-3xl md:text-5xl font-black tracking-tight mb-4 text-gray-900 dark:text-white">The Experience</h2>
+<h2 class="text-3xl md:text-5xl font-black tracking-tight mb-4 text-gray-900 dark:text-white">Das Erlebnis</h2>
 <p class="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">Tauche ein in eine Welt voller Rhythmus und Leidenschaft. Wir bieten mehr als nur Tanzunterricht.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[240px]">
@@ -152,7 +153,7 @@
 <span class="material-symbols-outlined text-5xl">diversity_3</span>
 </div>
 <div class="relative z-10">
-<h3 class="text-2xl font-bold text-white mb-2">No partner needed</h3>
+<h3 class="text-2xl font-bold text-white mb-2">Kein Tanzpartner nötig</h3>
 <p class="text-gray-400 max-w-md">Wir rotieren die Partner kontinuierlich. Du triffst ständig neue Leute und lernst schneller, dich auf verschiedene Tanzstile einzustellen.</p>
 </div>
 <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -171,7 +172,7 @@
 <span class="material-symbols-outlined text-4xl">nightlife</span>
 </div>
 <div>
-<h3 class="text-xl font-bold text-white mb-1">Top Location</h3>
+<h3 class="text-xl font-bold text-white mb-1">Top Standort</h3>
 <p class="text-sm text-gray-400">Das modernste Studio im Herzen Zürichs.</p>
 </div>
 </div>
@@ -183,13 +184,13 @@
 </div>
 <div class="relative z-10 p-8 h-full flex flex-col justify-center">
 <h3 class="text-3xl font-black text-white mb-2">The Jungle Club Vibe</h3>
-<p class="text-gray-300 max-w-sm leading-relaxed">Tanzen in einer topmodernen Location mit High-End Soundsystem und atmosphärischem Lichtdesign.</p>
+<p class="text-gray-300 max-w-sm leading-relaxed">Tanzen in einer topmodernen Standort mit High-End Soundsystem und atmosphärischem Lichtdesign.</p>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- Registration Form -->
+<!-- Anmeldung Form -->
 <section class="py-24 bg-background-dark/50 px-6 md:px-20 relative overflow-hidden" id="registration">
 <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
 <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-accent-teal/5 blur-[120px] rounded-full translate-y-1/2 -translate-x-1/2"></div>
@@ -247,7 +248,7 @@
 </div>
 </div>
 </section>
-<!-- Location & Contact -->
+<!-- Standort & Contact -->
 <section class="py-24 px-6 md:px-20 bg-background-light dark:bg-background-dark" id="location">
 <div class="mx-auto max-w-7xl">
 <div class="flex flex-col lg:flex-row gap-12 items-stretch">
@@ -303,34 +304,43 @@
 </div>
 </section>
 <!-- Footer -->
-<footer class="bg-card-dark border-t border-white/5 py-12 px-6 md:px-20">
-<div class="mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center gap-8">
-<div class="flex items-center gap-3 opacity-80">
-<div class="text-primary">
-<span class="material-symbols-outlined text-3xl">local_fire_department</span>
-</div>
-<span class="text-lg font-black uppercase tracking-tighter text-white">Latin Dance <span class="text-accent-teal">Passion</span></span>
-</div>
-<div class="flex gap-8 text-sm text-gray-500 font-medium">
-<a class="hover:text-white transition-colors" href="index.html">Impressum</a>
-<a class="hover:text-white transition-colors" href="#">Datenschutz</a>
-<a class="hover:text-white transition-colors" href="#">AGB</a>
-</div>
-<div class="flex gap-4">
-<a class="size-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-accent-teal hover:border-accent-teal transition-all" href="#">
-<span class="material-symbols-outlined text-xl">share</span>
-</a>
-<a class="size-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-accent-teal hover:border-accent-teal transition-all" href="#">
-<span class="material-symbols-outlined text-xl">camera</span>
-</a>
-<a class="size-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-accent-teal hover:border-accent-teal transition-all" href="#">
-<span class="material-symbols-outlined text-xl">play_circle</span>
-</a>
-</div>
-</div>
-<div class="mt-12 text-center text-gray-600 text-xs">
-                © 2024 Latin Dance Passion Zürich. All rights reserved. Design by Jungle Club Creative.
+
+<footer class="bg-jungle-dark border-t border-white/10 pt-16 pb-8">
+    <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="space-y-6">
+            <h4 class="text-xl font-black uppercase italic italic text-white">Latin Dance <span class="text-primary">Passion</span></h4>
+            <p class="text-white/50 text-sm">Zürich's premium dance school experience at The Jungle Club.</p>
+            <div class="flex gap-4">
+                <span class="px-3 py-1 rounded bg-white/5 text-[10px] font-bold text-white/70 border border-white/10 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-xs">verified_user</span> SWISS QUALITY INSURANCE
+                </span>
             </div>
+        </div>
+        <div class="space-y-4">
+            <h5 class="text-white font-bold">Klassen</h5>
+            <ul class="space-y-2 text-sm text-white/50">
+                <li><a href="salsa.html" class="hover:text-primary transition-colors">Salsa Puertorriqueña</a></li>
+                <li><a href="salsa.html" class="hover:text-primary transition-colors">Salsa Cubana</a></li>
+                <li><a href="bachata.html" class="hover:text-primary transition-colors">Bachata Sensual</a></li>
+            </ul>
+        </div>
+        <div class="space-y-4">
+            <h5 class="text-white font-bold">Kontakt</h5>
+            <ul class="space-y-2 text-sm text-white/50">
+                <li>The Jungle Club, Zürich</li>
+                <li>WhatsApp: +41 XX XXX XX XX</li>
+                <li>Email: info@latindancepassion.ch</li>
+            </ul>
+        </div>
+        <div class="space-y-4">
+            <h5 class="text-white font-bold">Zertifizierungen</h5>
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_TRUST_BADGE_PLACEHOLDER" alt="Swiss Quality" class="h-12 opacity-50 grayscale hover:grayscale-0 transition-all">
+        </div>
+    </div>
+    <div class="max-w-[1200px] mx-auto px-6 mt-16 pt-8 border-t border-white/5 text-center">
+        <p class="text-[10px] text-white/30 font-medium">© 2026 Latin Dance Passion GMBH. Audit 2.0 by KAI.</p>
+    </div>
 </footer>
+
 </div>
 </body></html>
